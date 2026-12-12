@@ -12,6 +12,10 @@
       --accent: #b91c1c;
       --accent-soft: #fef2f2;
     }
+    html {
+      overflow-y: scroll;
+      scrollbar-gutter: stable;
+    }
     body {
       font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
       background-color: #f4f6f9;
@@ -73,7 +77,7 @@
         </div>
         <div class="min-w-0">
           <h1 class="font-bold text-slate-900 text-sm sm:text-base truncate">腿姐冲刺时政 · 全考点刷题</h1>
-          <p class="text-[11px] text-slate-500 hidden sm:block">100% 覆盖 7 页纸 60 条核心考点 · 错题附知识点卡片</p>
+          <p class="text-[11px] text-slate-500 hidden sm:block">100% 覆盖 60 条考点 · 多选含真题干扰项（2/3/4选混合）</p>
         </div>
       </div>
 
@@ -432,15 +436,15 @@
         answer: ['A', 'B', 'C'],
         explanation: 'D项张冠李戴：科学决策才是干部干事创业的重要前提（直接决定政绩的成色和实效），真抓实干才是正确政绩观的实践路径和作风要求。A、B、C正确。' },
       { id: 10, type: 'multi', module: 'party', pointIds: [37],
-        stem: '中国共产党105年不懈奋斗的伟大历史意义包括',
+        stem: '中国共产党105年不懈奋斗创造了伟大历史意义。下列属于这五大历史意义的有',
         options: [
-          'A. 从根本上改变了中国人民的前途命运',
-          'B. 开辟了实现中华民族伟大复兴的正确道路',
-          'C. 展示了马克思主义的强大生命力，深刻影响了世界历史进程',
-          'D. 锻造了强大的中国共产党'
+          'A. 从根本上改变了中国人民的前途命运，开辟了实现中华民族伟大复兴的正确道路',
+          'B. 展示了马克思主义的强大生命力，深刻影响了世界历史进程',
+          'C. 锻造了强大的中国共产党',
+          'D. 确立了全球统一的社会制度发展模式'
         ],
-        answer: ['A', 'B', 'C', 'D'],
-        explanation: '考点37原文完整概括了党105年不懈奋斗的五大历史意义，四项全选。' },
+        answer: ['A', 'B', 'C'],
+        explanation: '考点37原文五大历史意义包含A、B、C三项内容；中国式现代化不输出模式、不搞“全球统一的社会制度发展模式”，D项错误。' },
       { id: 11, type: 'single', module: 'party', pointIds: [38],
         stem: '历史和人民之所以选择中国共产党，根本在于我们党具有其他政党和政治力量无可比拟的',
         options: [
@@ -488,11 +492,11 @@
         options: [
           'A. 有利于抢占科技和产业制高点、把握发展主动权',
           'B. 有利于发展新质生产力、建设现代化产业体系',
-          'C. 有利于提高人民生活品质',
-          'D. 有利于促进人的全面发展和社会全面进步'
+          'C. 有利于迅速淘汰全部传统制造业产能',
+          'D. 有利于提高人民生活品质、促进人的全面发展和社会全面进步'
         ],
-        answer: ['A', 'B', 'C', 'D'],
-        explanation: '考点3原文三个维度：抢占科技和产业制高点/把握主动权 + 发展新质生产力/建设现代化产业体系 + 提高人民生活品质/促进人的全面发展和社会全面进步。' },
+        answer: ['A', 'B', 'D'],
+        explanation: '考点3原文包含A、B、D三个维度；发展未来产业并非“迅速淘汰全部传统制造业”（要坚持先立后破、推动传统产业转型升级），C项错误。' },
       { id: 16, type: 'multi', module: 'economy', pointIds: [5],
         stem: '未来产业培育周期长、市场风险大、涉及面广。关于如何发展未来产业，下列举措正确的有',
         options: [
@@ -644,15 +648,15 @@
         answer: ['B'],
         explanation: '考点31原文：维护农民土地承包经营权的关键，是现有农村土地承包关系保持稳定并长久不变。' },
       { id: 31, type: 'multi', module: 'economy', pointIds: [31],
-        stem: '做好第二轮土地承包到期后再延长三十年试点工作的意见，重点强调的“四个坚持”包括',
+        stem: '做好第二轮土地承包到期后再延长三十年试点工作，意见重点强调的原则包括',
         options: [
-          'A. 坚持集体所有制不动摇',
-          'B. 坚持农户家庭承包经营',
-          'C. 坚持农民主体地位',
-          'D. 坚持维护农村社会稳定'
+          'A. 坚持集体所有制不动摇，坚持农户家庭承包经营',
+          'B. 坚持农民主体地位',
+          'C. 坚持维护农村社会稳定',
+          'D. 坚持将农村承包地全面私有化以便利自由买卖'
         ],
-        answer: ['A', 'B', 'C', 'D'],
-        explanation: '考点31原文四个坚持并列，适合多选背诵，四项全选。' },
+        answer: ['A', 'B', 'C'],
+        explanation: '考点31原文“四个坚持”核心是坚持集体所有制不动摇、农户家庭承包经营、农民主体地位和维护农村社会稳定；我国农村土地坚持集体所有制，绝不搞私有化，D项错误。' },
       { id: 32, type: 'single', module: 'economy', pointIds: [32],
         stem: '推进碳达峰碳中和、加快发展方式绿色转型的“重要抓手”，同时也是维护国家能源安全、促进产业提质升级的重要支撑的是',
         options: [
@@ -910,15 +914,15 @@
         answer: ['B'],
         explanation: '考点10原文：世界人工智能合作组织是全球人工智能领域首个政府间国际组织，总部设在中国上海，向各国特别是“全球南方”国家敞开大门。' },
       { id: 57, type: 'multi', module: 'diplomacy', pointIds: [10],
-        stem: '围绕世界人工智能合作组织与全球人工智能治理，各国应秉持“以人为本、向上向善”理念。中方提出的4点意见包括',
+        stem: '围绕世界人工智能合作组织与全球人工智能治理，中方提出4点意见。下列属于这4点意见内容的有',
         options: [
-          'A. 坚持开放共赢，驱动创新发展',
-          'B. 强化风险意识，确保安全可控',
+          'A. 坚持开放共赢，驱动创新发展；强化风险意识，确保安全可控',
+          'B. 构筑技术壁垒，限制发展中国家获取核心算力与开源模型',
           'C. 鼓励包容并蓄，促进文明互鉴',
           'D. 倡导和衷共济，完善全球治理'
         ],
-        answer: ['A', 'B', 'C', 'D'],
-        explanation: '考点10原文4点意见完整呈现，四项全选。' },
+        answer: ['A', 'C', 'D'],
+        explanation: '考点10原文强调向各国特别是“全球南方”国家敞开大门、坚持开放共赢，B项“构筑技术壁垒、限制发展中国家”与中方立场完全相反。A、C、D正确。' },
       { id: 58, type: 'multi', module: 'diplomacy', pointIds: [36],
         stem: '《构建更加公正合理的全球治理体系：中国的理念、倡议与行动》白皮书指出，落实全球治理倡议要把握四个“最”。下列对应正确的有',
         options: [
@@ -1070,15 +1074,15 @@
         answer: ['B'],
         explanation: '考点58原文：最高领导人战略引领是中朝关系的最大优势（和根本保障）；“三个不会改变”彰显中朝关系的特殊性，是推动两国关系高水平发展的定盘星。' },
       { id: 73, type: 'multi', module: 'diplomacy', pointIds: [59],
-        stem: '今年是中国同东盟建立全面战略伙伴关系5周年。关于中国—东盟合作的成就与展望，下列说法正确的有',
+        stem: '今年是中国同东盟建立全面战略伙伴关系5周年。关于中国—东盟合作的最新成就与展望，下列说法正确的有',
         options: [
-          'A. 中国—东盟自贸区3.0版升级议定书已经签署，并制定实施《行动计划（2026—2030）》',
-          'B. 雅万高铁、中老铁路、平陆运河正式通航、“东盟签证”落地实施，互联互通持续加强',
-          'C. 展望未来，中方期待早日达成“南海行为准则”，筑牢和平安宁保障',
-          'D. 愿同东盟办好明年人工智能合作年，开展“人工智能+”合作'
+          'A. 中国—东盟自贸区3.0版升级议定书已经签署，平陆运河正式通航，“东盟签证”落地实施',
+          'B. 中国—东盟自贸区2.0版升级谈判目前尚未启动',
+          'C. 双方已于今年正式签署生效“南海行为准则”',
+          'D. 展望未来，中方期待早日达成“南海行为准则”，并愿同东盟办好明年人工智能合作年'
         ],
-        answer: ['A', 'B', 'C', 'D'],
-        explanation: '考点59原文涵盖成就、启示与展望多要点，四项全选。' },
+        answer: ['A', 'D'],
+        explanation: 'B项错（已签署自贸区3.0版升级议定书）；C项错（原文为“期待早日达成”南海行为准则，而非已正式签署生效）。仅A、D正确。' },
       { id: 74, type: 'multi', module: 'diplomacy', pointIds: [60],
         stem: '习近平主席就维护和促进中东和平稳定提出四点主张，并重申中方在巴以问题上的立场。下列对应与表述正确的有',
         options: [
@@ -1094,7 +1098,7 @@
     // =========================================================================
     // 4. 状态管理 & 本地持久化 (try/catch 保护)
     // =========================================================================
-    const STORAGE_KEY = 'tuijie27_shizheng_quiz_v1';
+    const STORAGE_KEY = 'tuijie27_shizheng_quiz_v3';
 
     function loadSavedState() {
       try {
@@ -1110,7 +1114,8 @@
       try {
         const payload = {
           answers: state.answers,
-          mistakes: state.mistakes
+          mistakes: state.mistakes,
+          savedNormalQid: state.savedNormalQid
         };
         localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
       } catch (e) {
@@ -1128,6 +1133,7 @@
       isRandomOrder: false,
       practiceMode: 'normal', // 'normal' | 'mistake_drill' | 'point_drill'
       drillPointId: null,
+      savedNormalQid: (saved && saved.savedNormalQid) ? saved.savedNormalQid : null,
       queue: QUESTIONS.map(q => q.id),
       currentIdx: 0,
       draftSelection: [],
@@ -1217,10 +1223,15 @@
       }
 
       state.queue = ids;
-      if (keepCurrentId && prevId && ids.includes(prevId)) {
+      if (typeof keepCurrentId === 'number' && ids.includes(keepCurrentId)) {
+        state.currentIdx = ids.indexOf(keepCurrentId);
+      } else if (keepCurrentId === true && prevId && ids.includes(prevId)) {
         state.currentIdx = ids.indexOf(prevId);
       } else {
         state.currentIdx = 0;
+      }
+      if (state.practiceMode === 'normal' && state.queue[state.currentIdx]) {
+        state.savedNormalQid = state.queue[state.currentIdx];
       }
       syncDraftSelection();
     }
@@ -1459,7 +1470,7 @@
       if (submitted) {
         const isRight = record.isCorrect;
         feedbackHtml = `
-          <div class="mt-5 space-y-4 animate-fade">
+          <div class="mt-5 space-y-4">
             <div class="rounded-xl p-4 border ${isRight ? 'bg-emerald-50/80 border-emerald-200' : 'bg-red-50/80 border-red-200'}">
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <div class="flex items-center gap-2 font-bold text-sm sm:text-base ${isRight ? 'text-emerald-800' : 'text-red-800'}">
@@ -1497,13 +1508,13 @@
 
       return `
         ${topBar}
-        <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden animate-fade">
+        <article id="practice-card" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden min-h-[460px] flex flex-col">
           <!-- 进度细条 -->
           <div class="h-1 bg-slate-100">
-            <div class="h-full bg-red-600 transition-all duration-300" style="width: ${Math.round(((state.currentIdx + 1) / state.queue.length) * 100)}%"></div>
+            <div class="h-full bg-red-600 transition-all duration-200" style="width: ${Math.round(((state.currentIdx + 1) / state.queue.length) * 100)}%"></div>
           </div>
 
-          <div class="p-4 sm:p-6">
+          <div class="p-4 sm:p-6 flex-1 flex flex-col">
             <!-- 题目头部：题型 + 结构化知识点定位 + 收藏错题按钮 -->
             <div class="flex flex-wrap items-start justify-between gap-2 mb-3">
               <div class="flex flex-wrap items-center gap-1.5 text-xs">
@@ -1526,7 +1537,7 @@
             </div>
 
             <!-- 题干 -->
-            <h2 class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed mb-5">
+            <h2 class="text-base sm:text-lg font-bold text-slate-900 leading-relaxed mb-5 min-h-[3.5rem]">
               ${q.stem}
               ${q.type === 'multi' ? '<span class="text-xs font-normal text-indigo-600 ml-1">（多选，错选漏选均不得分）</span>' : ''}
             </h2>
@@ -2005,6 +2016,10 @@
       const idxBtn = e.target.closest('[data-sheet-idx]');
       if (idxBtn) {
         state.currentIdx = Number(idxBtn.dataset.sheetIdx);
+        if (state.practiceMode === 'normal') {
+          state.savedNormalQid = state.queue[state.currentIdx];
+          persistState();
+        }
         state._drillResult = null;
         syncDraftSelection();
         closeSheetModal();
@@ -2059,6 +2074,10 @@
       } else if (action === 'prev-q') {
         if (state.currentIdx > 0) {
           state.currentIdx -= 1;
+          if (state.practiceMode === 'normal') {
+            state.savedNormalQid = state.queue[state.currentIdx];
+            persistState();
+          }
           state._drillResult = null;
           syncDraftSelection();
           render();
@@ -2066,10 +2085,13 @@
       } else if (action === 'next-q') {
         if (state.currentIdx < state.queue.length - 1) {
           state.currentIdx += 1;
+          if (state.practiceMode === 'normal') {
+            state.savedNormalQid = state.queue[state.currentIdx];
+            persistState();
+          }
           state._drillResult = null;
           syncDraftSelection();
           render();
-          window.scrollTo({ top: 0, behavior: 'smooth' });
         } else {
           showToast('本轮题目已全部刷完！可前往统计或错题本复盘', 'success');
         }
@@ -2116,15 +2138,18 @@
         state.practiceMode = 'normal';
         state.drillPointId = null;
         state._drillResult = null;
-        rebuildQueue(false);
+        rebuildQueue(state.savedNormalQid || false);
         render();
       } else if (action === 'start-mistake-drill') {
+        if (state.practiceMode === 'normal' && state.queue[state.currentIdx]) {
+          state.savedNormalQid = state.queue[state.currentIdx];
+          persistState();
+        }
         state.practiceMode = 'mistake_drill';
         state._drillResult = null;
         state.view = 'practice';
         rebuildQueue(false);
         render();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
       } else if (action === 'go-practice') {
         state.view = 'practice';
         render();
@@ -2180,6 +2205,10 @@
           }
         }, 60);
       } else if (action === 'drill-point') {
+        if (state.practiceMode === 'normal' && state.queue[state.currentIdx]) {
+          state.savedNormalQid = state.queue[state.currentIdx];
+          persistState();
+        }
         const pid = Number(btn.dataset.pid);
         state.practiceMode = 'point_drill';
         state.drillPointId = pid;
@@ -2187,7 +2216,6 @@
         state.view = 'practice';
         rebuildQueue(false);
         render();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
       } else if (action === 'toggle-cloze') {
         state.clozeMode = !state.clozeMode;
         render();
@@ -2283,25 +2311,37 @@
           handleSubmitCurrent();
         } else if (submitted && state.currentIdx < state.queue.length - 1) {
           state.currentIdx += 1;
+          if (state.practiceMode === 'normal') {
+            state.savedNormalQid = state.queue[state.currentIdx];
+            persistState();
+          }
           state._drillResult = null;
           syncDraftSelection();
           render();
         }
       } else if (e.key === 'ArrowLeft' && state.currentIdx > 0) {
         state.currentIdx -= 1;
+        if (state.practiceMode === 'normal') {
+          state.savedNormalQid = state.queue[state.currentIdx];
+          persistState();
+        }
         state._drillResult = null;
         syncDraftSelection();
         render();
       } else if (e.key === 'ArrowRight' && state.currentIdx < state.queue.length - 1) {
         state.currentIdx += 1;
+        if (state.practiceMode === 'normal') {
+          state.savedNormalQid = state.queue[state.currentIdx];
+          persistState();
+        }
         state._drillResult = null;
         syncDraftSelection();
         render();
       }
     });
 
-    // 初始化渲染
-    rebuildQueue(false);
+    // 初始化渲染（自动恢复上次全库刷题位置）
+    rebuildQueue(state.savedNormalQid || false);
     render();
   </script>
 </body>
